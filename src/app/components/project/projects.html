@@ -1,6 +1,6 @@
 <div class="project-container">
     <div class="projects-row">
-        <div class="project-card">
+        <div class="project-card" (click)="openModal('Coffee Shop Menu Sim', 'content...')">
             <img class="project-image" />
             <h2>Coffee Shop Menu Sim</h2>
             <h4>Full Stack Web Application</h4>
@@ -14,7 +14,7 @@
             ]">
             </app-language-bar>
         </div>
-        <div class="project-card">
+        <div class="project-card" (click)="openModal('NomNom Food Tracker', 'content...')">
             <img class="project-image" src="assets\images\nomnom.png" />
             <h2>NomNom Food Tracker</h2>
             <h4>Cross Platform Restaurant Dish Tracker</h4>
@@ -28,16 +28,16 @@
 
 
     <div class="projects-row">
-        <div class="project-card">
+        <div class="project-card" (click)="openModal('AniRecommendation', 'content...')">
             <img class="project-image" />
             <h2>AniRecommendation</h2>
-            <h4>Full Stack Python Desktop App</h4>
+            <h4>Full Stack ML Python Desktop App</h4>
             <app-language-bar [languages]="[
                 {name:'Python', percentage:100, color:'#3572a5'},
             ]">
             </app-language-bar>
         </div>
-        <div class="project-card">
+        <div class="project-card" (click)="openModal('PowerLog', 'content...')">
             <img class="project-image" src="assets\images\powerlog.png" />
             <h2>PowerLog</h2>
             <h4>Personal Activity Logging App</h4>
@@ -50,7 +50,7 @@
     </div>
 
     <div class="projects-row">
-        <div class="project-card">
+        <div class="project-card" (click)="openModal('Sales API Full Stack', 'content...')">
             <img class="project-image" />
             <h2>Sales API Full Stack</h2>
             <h4>Controller Based API & Vue Frontend</h4>
@@ -63,7 +63,7 @@
             ]">
             </app-language-bar>
         </div>
-        <div class="project-card" (click)="openModal('test', 'test')">
+        <div class="project-card" (click)="openModal('Portfolio', 'content...')">
             <img class="project-image" src="assets/images/portfolio.png" />
             <h2>Portfolio</h2>
             <h4>Website Portfolio</h4>
