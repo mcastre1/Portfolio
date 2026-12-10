@@ -1,8 +1,8 @@
 <div class="project-container">
     <div class="projects-row">
         <div class="project-card" (click)="openModal('Coffee Shop Menu Sim', 'content...')">
-            <img class="project-image" />
             <h2>Coffee Shop Menu Sim</h2>
+            <img class="project-image" />
             <h4>Full Stack Web Application</h4>
             <app-language-bar [languages]="[
                 {name:'TypeScript', percentage:39.7, color:'#3178c6'},
@@ -15,8 +15,8 @@
             </app-language-bar>
         </div>
         <div class="project-card" (click)="openModal('NomNom Food Tracker', 'content...')">
-            <img class="project-image" src="assets\images\nomnom.png" />
             <h2>NomNom Food Tracker</h2>
+            <img class="project-image" src="assets\images\nomnom.png" />
             <h4>Cross Platform Restaurant Dish Tracker</h4>
             <app-language-bar [languages]="[
                 {name:'TypeScript', percentage:99.5, color:'#3178c6'},
@@ -29,8 +29,8 @@
 
     <div class="projects-row">
         <div class="project-card" (click)="openModal('AniRecommendation', 'content...')">
-            <img class="project-image" />
             <h2>AniRecommendation</h2>
+            <img class="project-image" />
             <h4>Full Stack ML Python Desktop App</h4>
             <app-language-bar [languages]="[
                 {name:'Python', percentage:100, color:'#3572a5'},
@@ -38,8 +38,8 @@
             </app-language-bar>
         </div>
         <div class="project-card" (click)="openModal('PowerLog', 'content...')">
-            <img class="project-image" src="assets\images\powerlog.png" />
             <h2>PowerLog</h2>
+            <img class="project-image" src="assets\images\powerlog.png" />
             <h4>Personal Activity Logging App</h4>
             <app-language-bar [languages]="[
                 {name:'TypeScript', percentage:97.6, color:'#3178c6'},
@@ -51,8 +51,8 @@
 
     <div class="projects-row">
         <div class="project-card" (click)="openModal('Sales API Full Stack', 'content...')">
-            <img class="project-image" />
             <h2>Sales API Full Stack</h2>
+            <img class="project-image" />
             <h4>Controller Based API & Vue Frontend</h4>
             <app-language-bar [languages]="[
                 {name:'C#', percentage:55.4, color:'#7355dd'},
@@ -64,8 +64,8 @@
             </app-language-bar>
         </div>
         <div class="project-card" (click)="openModal('Portfolio', 'content...')">
-            <img class="project-image" src="assets/images/portfolio.png" />
             <h2>Portfolio</h2>
+            <img class="project-image" src="assets/images/portfolio.png" />
             <h4>Website Portfolio</h4>
             <app-language-bar [languages]="[
                 {name:'HTML', percentage:39.2, color:'#9e3b24'},
@@ -79,7 +79,7 @@
 </div>
 
 @if (isModalOpen) {
-<div class="modal-overlay">
+<div class="modal-overlay" (click)="closeModal()">
     <div class="modal-content">
         <h2>{{ modalTitle }}</h2>
         <p>{{ modalContent }}</p>

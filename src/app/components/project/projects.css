@@ -68,6 +68,7 @@
     box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
 }
 
+
 .project-card {
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
