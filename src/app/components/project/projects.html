@@ -1,9 +1,10 @@
 <div class="project-container">
     <div class="projects-row">
         <div class="project-card" (click)="openModal('Coffee Shop Menu Sim', 'content...')">
-            <img class="project-image" />
             <h2>Coffee Shop Menu Sim</h2>
-            <h4>Full Stack Web Application</h4>
+            <img class="project-image" />
+            <h3>Full Stack Web Application</h3>
+            <h4>Flask | Angular | Auth0</h4>
             <app-language-bar [languages]="[
                 {name:'TypeScript', percentage:39.7, color:'#3178c6'},
                 {name:'Python', percentage:23.5, color:'#3572a5'},
@@ -15,9 +16,10 @@
             </app-language-bar>
         </div>
         <div class="project-card" (click)="openModal('NomNom Food Tracker', 'content...')">
-            <img class="project-image" src="assets\images\nomnom.png" />
             <h2>NomNom Food Tracker</h2>
-            <h4>Cross Platform Restaurant Dish Tracker</h4>
+            <img class="project-image" src="assets\images\nomnom.png" />
+            <h3>Cross Platform Restaurant Dish Tracker</h3>
+            <h4>React Native | Expo | Supabase</h4>
             <app-language-bar [languages]="[
                 {name:'TypeScript', percentage:99.5, color:'#3178c6'},
                 {name:'JavaScript', percentage:0.5, color:'#f1e05a'}
@@ -29,18 +31,20 @@
 
     <div class="projects-row">
         <div class="project-card" (click)="openModal('AniRecommendation', 'content...')">
-            <img class="project-image" />
             <h2>AniRecommendation</h2>
-            <h4>Full Stack ML Python Desktop App</h4>
+            <img class="project-image" />
+            <h3>Full Stack ML Python Desktop App</h3>
+            <h4>FastAPI | PyQt6 | ML</h4>
             <app-language-bar [languages]="[
                 {name:'Python', percentage:100, color:'#3572a5'},
             ]">
             </app-language-bar>
         </div>
         <div class="project-card" (click)="openModal('PowerLog', 'content...')">
-            <img class="project-image" src="assets\images\powerlog.png" />
             <h2>PowerLog</h2>
-            <h4>Personal Activity Logging App</h4>
+            <img class="project-image" src="assets\images\powerlog.png" />
+            <h3>Personal Activity Logging App</h3>
+            <h4>React Native | Expo</h4>
             <app-language-bar [languages]="[
                 {name:'TypeScript', percentage:97.6, color:'#3178c6'},
                 {name:'JavaScript', percentage:2.4, color:'#f1e05a'}
@@ -51,9 +55,10 @@
 
     <div class="projects-row">
         <div class="project-card" (click)="openModal('Sales API Full Stack', 'content...')">
-            <img class="project-image" />
             <h2>Sales API Full Stack</h2>
-            <h4>Controller Based API & Vue Frontend</h4>
+            <img class="project-image" />
+            <h3>Controller Based API & Vue Frontend</h3>
+            <h4>C# ASP.NET | Vue</h4>
             <app-language-bar [languages]="[
                 {name:'C#', percentage:55.4, color:'#7355dd'},
                 {name:'Vue', percentage:34, color:'#41b883'},
@@ -64,9 +69,10 @@
             </app-language-bar>
         </div>
         <div class="project-card" (click)="openModal('Portfolio', 'content...')">
-            <img class="project-image" src="assets/images/portfolio.png" />
             <h2>Portfolio</h2>
-            <h4>Website Portfolio</h4>
+            <img class="project-image" src="assets/images/portfolio.png" />
+            <h3>Website Portfolio</h3>
+            <h4>Angular | CloudFlare | CI/CD</h4>
             <app-language-bar [languages]="[
                 {name:'HTML', percentage:39.2, color:'#9e3b24'},
                 {name:'TypeScript', percentage:37.7, color:'#3178c6'},
@@ -79,7 +85,7 @@
 </div>
 
 @if (isModalOpen) {
-<div class="modal-overlay">
+<div class="modal-overlay" (click)="closeModal()">
     <div class="modal-content">
         <h2>{{ modalTitle }}</h2>
         <p>{{ modalContent }}</p>
