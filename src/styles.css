@@ -69,3 +69,10 @@ a:focus{
   outline: 3px solid #a855f7;
   outline-offset: 3px;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
