@@ -57,3 +57,14 @@ body {
 .footer h3 {
     margin: 0;
 }
+
+button:focus,
+a:focus{
+  outline: 3px solid #a855f7;
+  outline-offset: 3px;
+}
+
+.edu-container:focus-visible {
+  outline: 3px solid #a855f7;
+  outline-offset: 3px;
+}
