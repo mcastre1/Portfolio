@@ -38,21 +38,21 @@
 <div class="education-container">
     <h2 class="section-title" style="color: var(--portfolio-heading); opacity: 1;">Education</h2>
     <div class="sections-container">
-        <div (click)="openWebsite('https://www.weber.edu/mscs')" class="section-container edu-container">
+        <div (click)="openWebsite('https://www.weber.edu/mscs')" (keydown.enter)="openWebsite('https://www.weber.edu/mscs')" class="section-container edu-container" tabindex="0">
             <h2 class="section-subheading">Master's</h2>
             <h3>Computer Science</h3>
             <p>Weber State University, Ogden</p>
             <p>2019 - 2021</p>
             <p style="color: var(--portfolio-accent);">GPA: 3.94</p>
         </div>
-        <div (click)="openWebsite('https://www.weber.edu/CS')" class="section-container edu-container">
+        <div (click)="openWebsite('https://www.weber.edu/CS')" (keydown.enter)="openWebsite('https://www.weber.edu/CS')" class="section-container edu-container" tabindex="0">
             <h2 class="section-subheading">Bachelor's</h2>
             <h3>Computer Science</h3>
             <p>Weber State University, Ogden</p>
             <p>2017 - 2019</p>
             <p style="color: var(--portfolio-accent);">GPA: 3.46</p>
         </div>
-        <div (click)="openWebsite('https://www.slcc.edu/csis/')" class="section-container edu-container">
+        <div (click)="openWebsite('https://www.slcc.edu/csis/')" (keydown.enter)="openWebsite('https://www.slcc.edu/csis/')" class="section-container edu-container" tabindex="0">
             <h2 class="section-subheading">Associate's</h2>
             <h3>Computer Science</h3>
             <p>Salt Lake City Community College, Taylorsville</p>
