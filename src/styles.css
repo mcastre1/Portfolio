@@ -64,7 +64,8 @@ a:focus{
   outline-offset: 3px;
 }
 
-.edu-container:focus-visible {
+.edu-container:focus-visible,
+.project-card:focus-visible {
   outline: 3px solid #a855f7;
   outline-offset: 3px;
 }
