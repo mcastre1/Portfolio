@@ -36,13 +36,14 @@
     color: var(--portfolio-text)
 }
 
+.infoToggle {
+    cursor: pointer;
+}
+
 .education-container {
     display: flex;
     flex-direction: column;
     width: 100%;
-    /* background-color: rgba(52, 50, 61, 0.08);
-    border: 1px solid rgba(137, 125, 221, 0.08);
-    padding: 2em; */
     border-radius: 16px;
     margin-top: 20px;
     margin-bottom: 20px;
