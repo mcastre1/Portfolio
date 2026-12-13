@@ -1,99 +1,15 @@
-<div class="project-container">
+<div class="projects-container">
 
     @for(project of projectList; track project.title){
-        <div class="project-card" (click)="openModal(project.title, '')" tabindex="0">
-            <h2>{{project.title}}</h2>
-            <img class="project-image" src={{project.image}}/>
-            <h3>{{project.subTitle}}</h3>
-            <h4>{{project.frameworks}}</h4>
-            <app-language-bar [languages]="project.languages">
-            </app-language-bar>
-        </div>
+    <div class="project-card" (click)="openModal(project.title, '')" tabindex="0">
+        <h2>{{project.title}}</h2>
+        <img class="project-image" src={{project.image}} />
+        <h3>{{project.subTitle}}</h3>
+        <h4>{{project.frameworks}}</h4>
+        <app-language-bar [languages]="project.languages">
+        </app-language-bar>
+    </div>
     }
-
-    <div class="projects-row">
-        <div class="project-card" (click)="openModal('Coffee Shop Menu Sim', 'content...')" tabindex="0">
-            <h2>Coffee Shop Menu Sim</h2>
-            <img class="project-image" src="assets\images\coffee.png"/>
-            <h3>Full Stack Web Application</h3>
-            <h4>Flask | Angular | Auth0</h4>
-            <app-language-bar [languages]="[
-                {name:'TypeScript', percentage:39.7, color:'#3178c6'},
-                {name:'Python', percentage:23.5, color:'#3572a5'},
-                {name:'Shell', percentage:21.5, color:'#89e051'},
-                {name:'HTML', percentage:7.3, color:'#e34c26'},
-                {name:'SCSS', percentage:5.2, color:'#c6538c'},
-                {name:'JavaScript', percentage:2.8, color:'#f1e05a'},
-            ]">
-            </app-language-bar>
-        </div>
-        <div class="project-card" (click)="openModal('NomNom Food Tracker', 'content...')" (keydown.enter)="openModal('NomNom Food Tracker', 'content...')" tabindex="0">
-            <h2>NomNom Food Tracker</h2>
-            <img class="project-image" src="assets\images\nomnom.png" />
-            <h3>Cross Platform Restaurant Dish Tracker</h3>
-            <h4>React Native | Expo | Supabase</h4>
-            <app-language-bar [languages]="[
-                {name:'TypeScript', percentage:99.5, color:'#3178c6'},
-                {name:'JavaScript', percentage:0.5, color:'#f1e05a'}
-            ]">
-            </app-language-bar>
-        </div>
-    </div>
-
-
-    <div class="projects-row">
-        <div class="project-card" (click)="openModal('AniRecommendation', 'content...')" tabindex="0">
-            <h2>AniRecommendation</h2>
-            <img class="project-image" src="assets/images/anirecommendation.png"/>
-            <h3>Full Stack ML Python Desktop App</h3>
-            <h4>FastAPI | PyQt6 | ML</h4>
-            <app-language-bar [languages]="[
-                {name:'Python', percentage:100, color:'#3572a5'},
-            ]">
-            </app-language-bar>
-        </div>
-        <div class="project-card" (click)="openModal('PowerLog', 'content...')" tabindex="0">
-            <h2>PowerLog</h2>
-            <img class="project-image" src="assets\images\powerlog.png" />
-            <h3>Personal Activity Logging App</h3>
-            <h4>React Native | Expo</h4>
-            <app-language-bar [languages]="[
-                {name:'TypeScript', percentage:97.6, color:'#3178c6'},
-                {name:'JavaScript', percentage:2.4, color:'#f1e05a'}
-            ]">
-            </app-language-bar>
-        </div>
-    </div>
-
-    <div class="projects-row">
-        <div class="project-card" (click)="openModal('Sales API Full Stack', 'content...')" tabindex="0">
-            <h2>Sales Full Stack</h2>
-            <img class="project-image" src="assets/images/salesapi.png"/>
-            <h3>Controller Based API & Vue Frontend</h3>
-            <h4>C# ASP.NET | Vue</h4>
-            <app-language-bar [languages]="[
-                {name:'C#', percentage:55.4, color:'#7355dd'},
-                {name:'Vue', percentage:34, color:'#41b883'},
-                {name:'CSS', percentage:5.7, color:'#663399'},
-                {name:'JavaScript', percentage:4.1, color:'#f1e05a'},
-                {name:'HTML', percentage:0.8, color:'#9e3b24'}
-            ]">
-            </app-language-bar>
-        </div>
-        <div class="project-card" (click)="openModal('Portfolio', 'content...')" tabindex="0">
-            <h2>Portfolio</h2>
-            <img class="project-image" src="assets/images/portfolio.png" />
-            <h3>Website Portfolio</h3>
-            <h4>Angular | CloudFlare | CI/CD</h4>
-            <app-language-bar [languages]="[
-                {name:'HTML', percentage:39.2, color:'#9e3b24'},
-                {name:'TypeScript', percentage:37.7, color:'#3178c6'},
-                {name:'CSS', percentage:21.6, color:'#663399'},
-                {name:'SCSS', percentage:1.5, color:'#c6538c'},
-            ]">
-            </app-language-bar>
-        </div>
-    </div>
 </div>
 
 @if (isModalOpen) {

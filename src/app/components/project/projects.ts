@@ -19,7 +19,7 @@ export class Projects {
   projectList: Project[] = [
     {
       title: 'Coffee Shop Menu Sim',
-      image: "assets\images\coffee.png",
+      image: 'assets/images/coffee.png',
       subTitle: 'Full Stack Web Application',
       frameworks: 'Flask | Angular | Auth0',
       languages: [{ name: 'TypeScript', percentage: 39.7, color: '#3178c6' },
@@ -31,7 +31,7 @@ export class Projects {
     },
     {
       title: 'NomNom Food Tracker',
-      image: "assets\images\nomnom.png",
+      image: "assets/images/nomnom.png",
       subTitle: 'Cross Platform Restaurant Dish Tracker',
       frameworks: 'React Native | Expo | Supabase',
       languages: [{ name: 'TypeScript', percentage: 99.5, color: '#3178c6' },
@@ -39,14 +39,14 @@ export class Projects {
     },
     {
       title: 'AniRecommendation',
-      image: "assets\images\anirecommendation.png",
+      image: "assets/images/anirecommendation.png",
       subTitle: 'Full Stack ML Python Desktop App',
       frameworks: 'FastAPI | PyQt6 | ML',
       languages: [{ name: 'Python', percentage: 100, color: '#3572a5' },]
     },
     {
       title: 'PowerLog',
-      image: "assets\images\powerlog.png",
+      image: "assets/images/powerlog.png",
       subTitle: 'Personal Activity Logging App',
       frameworks: 'React Native | Expo',
       languages: [{ name: 'TypeScript', percentage: 97.6, color: '#3178c6' },
@@ -54,7 +54,7 @@ export class Projects {
     },
     {
       title: 'Sales Full Stack',
-      image: "assets\images\salesapi.png",
+      image: "assets/images/salesapi.png",
       subTitle: 'Controller Based API & Vue Frontend',
       frameworks: 'C# ASP.NET | Vue',
       languages: [{ name: 'C#', percentage: 55.4, color: '#7355dd' },
@@ -65,7 +65,7 @@ export class Projects {
     },
     {
       title: 'Portfolio',
-      image: "assets\images\portfolio.png",
+      image: "assets/images/portfolio.png",
       subTitle: 'Website Portfolio',
       frameworks: 'Angular | CloudFlare | CI/CD',
       languages: [{ name: 'HTML', percentage: 39.2, color: '#9e3b24' },
