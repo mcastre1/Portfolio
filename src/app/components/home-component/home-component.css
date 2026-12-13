@@ -40,6 +40,20 @@
     cursor: pointer;
 }
 
+.details {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition:
+    opacity 0.3s ease,
+    max-height 0.3s ease;
+}
+
+.details.show {
+  opacity: 1;
+  max-height: 200px;
+}
+
 .education-container {
     display: flex;
     flex-direction: column;

@@ -18,7 +18,7 @@ export class HomeComponent {
 
   private showWarning = false;
   showMore = false;
-  openWebsite(url: string): void{
+  openWebsite(url: string): void {
     window.open(url, '_blank');
   }
 
@@ -26,7 +26,7 @@ export class HomeComponent {
     this.showWarning = false;
   }
 
-  moreToggle():void{
+  moreToggle(): void {
     this.showMore = !this.showMore;
   }
 }
