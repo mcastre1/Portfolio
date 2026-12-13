@@ -17,19 +17,20 @@
             I've always loved technology, problem-solving, and the process of building something from nothing. Whether
             it's front-end design or back-end logic, I enjoy seeing an idea grow into a real solution that people can
             use.</p>
-
         <p style="font-size: .950rem;">My journey hasn't been a straight line. After coming to the United States as a child, immigration and work
             authorization challenges made it difficult to enter the software industry, even after earning my Master's
             degree in Computer Science. Instead of giving up, I continued learning, building projects, and supporting
             myself through construction and contracting work. Those experiences taught me discipline, accountability,
             and the value of hard work. </p>
-        <p style="font-size: .950rem;">
+        <p class="details" style="font-size: .950rem;" [class.show]="showMore">
             Today, I finally have the opportunity to pursue the career I've been working toward for years. While I may
             not have a long list of corporate software positions on my résumé, I bring determination, curiosity, and a
             genuine passion for technology. I'm someone who enjoys learning, solving difficult problems, and creating
             solutions that make a difference. Most of all, I'm excited to continue growing as a developer and contribute
             wherever I can make a positive impact.
         </p>
+        <p class="infoToggle" (click)="moreToggle()" style="width: 100%; text-align: end; color: var(--portfolio-accent);">{{showMore ? 'Show less..' : 'Show more..'}}</p>
+        
     </div>
 </div>
 <app-icon-track id="education" [iconNames]="['css3-icon', 'python-icon', 'csharp-icon', 'cplusplus-icon', 'java-icon', 'html5-icon']"

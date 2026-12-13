@@ -17,12 +17,16 @@ export class HomeComponent {
   private toolsPlatforms = ['Git', 'Github', 'Azure', 'SQL Server', 'PostgreSQL', 'Postman', 'VS Code', 'Cloudflare', 'Expo', 'Docker', 'Power Platforms'];
 
   private showWarning = false;
-
-  openWebsite(url: string): void{
+  showMore = false;
+  openWebsite(url: string): void {
     window.open(url, '_blank');
   }
 
   closeWarning(): void {
     this.showWarning = false;
+  }
+
+  moreToggle(): void {
+    this.showMore = !this.showMore;
   }
 }

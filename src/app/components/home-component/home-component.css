@@ -36,13 +36,28 @@
     color: var(--portfolio-text)
 }
 
+.infoToggle {
+    cursor: pointer;
+}
+
+.details {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition:
+    opacity 0.3s ease,
+    max-height 0.3s ease;
+}
+
+.details.show {
+  opacity: 1;
+  max-height: 200px;
+}
+
 .education-container {
     display: flex;
     flex-direction: column;
     width: 100%;
-    /* background-color: rgba(52, 50, 61, 0.08);
-    border: 1px solid rgba(137, 125, 221, 0.08);
-    padding: 2em; */
     border-radius: 16px;
     margin-top: 20px;
     margin-bottom: 20px;
