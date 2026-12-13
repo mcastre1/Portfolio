@@ -3,11 +3,12 @@ import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule, MatIconRegistry } from '@angular/material/icon';
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { IconService } from '../../services/icon';
-
+import {MatMenuModule} from '@angular/material/menu';
 @Component({
   imports: [MatToolbarModule,
     MatButtonModule,
     MatIconModule,
+    MatMenuModule
   ],
   standalone: true,
   selector: 'app-navbar',

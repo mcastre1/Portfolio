@@ -71,6 +71,23 @@ a:focus{
   outline-offset: 3px;
 }
 
+.mat-mdc-menu-panel {
+    background: #1b1b24 !important;
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    border-radius: 12px !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+.mat-mdc-menu-item {
+    color: var(--portfolio-heading) !important;
+}
+
+.mat-mdc-menu-item:hover {
+    background: rgba(139, 92, 246, 0.15) !important;
+}
+.mat-mdc-menu-item .mat-icon {
+    color: #8b5cf6;
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;
