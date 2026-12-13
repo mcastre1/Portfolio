@@ -3,14 +3,7 @@
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
     margin-bottom: 2em;
-}
-
-.projects-row {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
-    gap: 2em;
-    margin-bottom: 2em;
+    width: 100%
 }
 
 .project-card {
@@ -38,8 +31,8 @@
 }
 
 @media (max-width: 768px) {
-    .projects-row {
-        flex-direction: column;
+    .projects-container{
+        grid-template-columns: 1fr;
     }
 }
 
