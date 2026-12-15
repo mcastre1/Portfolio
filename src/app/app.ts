@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, HostListener, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Navbar } from './components/navbar/navbar';
 import { EmberBackground } from './components/ember-background/ember-background';
@@ -12,4 +12,10 @@ import { MatIcon, MatIconModule } from '@angular/material/icon';
 })
 export class App {
   protected readonly title = signal('portfolio');
+  showToTopButton = false;
+
+  @HostListener('window:scroll')
+  onScroll() {
+    this.showToTopButton = window.scrollY > 750;
+  }
 }
