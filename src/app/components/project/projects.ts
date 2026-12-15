@@ -13,13 +13,12 @@ import { Project } from '../../models/project';
 
 export class Projects {
   isModalOpen = false;
-  modalTitle = '';
-  modalContent = '';
+  selectedProject?: Project;
 
   projectList: Project[] = [
     {
       title: 'Coffee Shop Menu Sim',
-      image: 'assets/images/coffee.png',
+      images: ['assets/images/coffee.png'],
       subTitle: 'Full Stack Web Application',
       frameworks: 'Flask | Angular | Auth0',
       languages: [{ name: 'TypeScript', percentage: 39.7, color: '#3178c6' },
@@ -31,7 +30,7 @@ export class Projects {
     },
     {
       title: 'NomNom Food Tracker',
-      image: "assets/images/nomnom.png",
+      images: ["assets/images/nomnom.png"],
       subTitle: 'Cross Platform Restaurant Dish Tracker',
       frameworks: 'React Native | Expo | Supabase',
       languages: [{ name: 'TypeScript', percentage: 99.5, color: '#3178c6' },
@@ -39,14 +38,14 @@ export class Projects {
     },
     {
       title: 'AniRecommendation',
-      image: "assets/images/anirecommendation.png",
+      images: ["assets/images/anirecommendation.png"],
       subTitle: 'Full Stack ML Python Desktop App',
       frameworks: 'FastAPI | PyQt6 | ML',
       languages: [{ name: 'Python', percentage: 100, color: '#3572a5' },]
     },
     {
       title: 'PowerLog',
-      image: "assets/images/powerlog.png",
+      images: ["assets/images/powerlog.png"],
       subTitle: 'Personal Activity Logging App',
       frameworks: 'React Native | Expo',
       languages: [{ name: 'TypeScript', percentage: 97.6, color: '#3178c6' },
@@ -54,7 +53,7 @@ export class Projects {
     },
     {
       title: 'Sales Full Stack',
-      image: "assets/images/salesapi.png",
+      images: ["assets/images/salesapi.png"],
       subTitle: 'Controller Based API & Vue Frontend',
       frameworks: 'C# ASP.NET | Vue',
       languages: [{ name: 'C#', percentage: 55.4, color: '#7355dd' },
@@ -65,7 +64,7 @@ export class Projects {
     },
     {
       title: 'Portfolio',
-      image: "assets/images/portfolio.png",
+      images: ["assets/images/portfolio.png"],
       subTitle: 'Website Portfolio',
       frameworks: 'Angular | CloudFlare | CI/CD',
       languages: [{ name: 'HTML', percentage: 39.2, color: '#9e3b24' },
@@ -75,10 +74,8 @@ export class Projects {
     },
   ];
 
-  openModal(title: string, content: string) {
-    this.modalTitle = title;
-    this.modalContent = content;
-    this.isModalOpen = true;
+  openModal(project: Project) {
+    this.selectedProject = project
   }
 
   closeModal() {

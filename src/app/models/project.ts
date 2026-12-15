@@ -1,6 +1,6 @@
 export interface Project {
     title: string;
-    image: string;
+    images: string[];
     subTitle: string;
     frameworks: string;
     languages: {

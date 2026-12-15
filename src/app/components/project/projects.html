@@ -1,9 +1,9 @@
 <div class="projects-container">
 
     @for(project of projectList; track project.title){
-    <div class="project-card" (click)="openModal(project.title, '')" tabindex="0">
+    <div class="project-card" (click)="openModal(project)" tabindex="0">
         <h2>{{project.title}}</h2>
-        <img class="project-image" src={{project.image}} />
+        <img class="project-image" src={{project.images[0]}} />
         <h3>{{project.subTitle}}</h3>
         <h4>{{project.frameworks}}</h4>
         <app-language-bar [languages]="project.languages">
@@ -12,11 +12,11 @@
     }
 </div>
 
-@if (isModalOpen) {
+@if (isModalOpen && selectedProject) {
 <div class="modal-overlay" (click)="closeModal()">
     <div class="modal-content">
-        <h2>{{ modalTitle }}</h2>
-        <p>{{ modalContent }}</p>
+        <h2>{{ selectedProject?.title }}</h2>
+        <p>{{ selectedProject?.frameworks }}</p>
         <button (click)="closeModal()">Close</button>
     </div>
 </div>
