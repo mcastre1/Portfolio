@@ -45,6 +45,8 @@
     justify-content: center;
     align-items: center;
 
+    overflow-y: auto;
+
     z-index: 1000;
 }
 
@@ -65,7 +67,6 @@
 
     padding: 1rem;
     align-items: center;
-    justify-content: center;
 }
 
 
@@ -84,7 +85,9 @@
 
 .carousel img {
     width: 100%;
-    height: auto;
+    max-height: 350px;
+
+    object-fit: contain;
 
     display: block;
     border-radius: 12px;
@@ -150,6 +153,12 @@
     .info-grid {
         flex-direction: column;
     }
+    .carousel img {
+        max-height: 250px;
+    }
+    .modal-content {
+        max-height: 60vh;
+    }
 }
 
 @media (min-width: 768px) {
@@ -157,6 +166,7 @@
         max-height: 400px;
         object-fit: contain;
     }
+    
 }
 
 
