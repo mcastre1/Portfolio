@@ -3,6 +3,9 @@ export interface Project {
     images: string[];
     subTitle: string;
     frameworks: string;
+    features: string[];
+    challenges: string[];
+    lessonsLearned: string[];
     languages: {
         name:string;
         percentage:number;
