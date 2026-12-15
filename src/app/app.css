@@ -2,6 +2,7 @@
     position: fixed;
     bottom: 24px;
     right: 24px;
+    overflow: hidden;
 
     width: 44px;
     height: 44px;
@@ -24,6 +25,7 @@
     z-index: 1000;
 
     transition: all 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .floating-btn.visible {
@@ -31,10 +33,24 @@
     pointer-events: auto;
     cursor: pointer;
 }
+.floating-btn:active {
+  transform: scale(0.95);
+}
 
-.floating-btn:hover {
-    transform: scale(1.05);
-    background: #6d28d9;
+.floating-btn:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.floating-btn:focus-visible {
+  outline: 3px solid #a855f7;
+  outline-offset: 4px;
+}
+
+@media (hover: hover) {
+    .floating-btn:hover {
+        transform: scale(1.05);
+        background: #6d28d9;
+    }
 }
 
 @media (max-width: 768px) {
