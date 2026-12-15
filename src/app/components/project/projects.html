@@ -22,7 +22,6 @@
         </div>
 
         <!-- Carousel -->
-
         <div class="carousel">
             <button class="carousel-btn left" (click)="previousImage()">
                 <mat-icon>chevron_left</mat-icon>
@@ -31,18 +30,14 @@
             <button class="carousel-btn right" (click)="nextImage()">
                 <mat-icon>chevron_right</mat-icon>
             </button>
-
-
         </div>
 
         <!-- Description -->
-
         <h3 class="description">
             {{ selectedProject.subTitle }}
         </h3>
 
         <!-- Features -->
-
         <section>
 
             <h3>Features</h3>
@@ -53,12 +48,10 @@
                 <li>{{ feature }}</li>
                 }
             </ul>
-
         </section>
 
         <div class="info-grid">
             <!-- Challenges -->
-
             <section>
 
                 <h3>Challenges</h3>
@@ -69,11 +62,9 @@
                     <li>{{ challenge }}</li>
                     }
                 </ul>
-
             </section>
 
             <!-- Learned -->
-
             <section>
 
                 <h3>What I Learned</h3>
@@ -84,7 +75,6 @@
                     <li>{{ lesson }}</li>
                     }
                 </ul>
-
             </section>
         </div>
     </div>
