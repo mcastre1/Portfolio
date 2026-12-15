@@ -18,4 +18,11 @@ export class App {
   onScroll() {
     this.showToTopButton = window.scrollY > 750;
   }
+
+  scrollToTop() {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
 }

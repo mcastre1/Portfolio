@@ -1,7 +1,7 @@
 <app-navbar></app-navbar>
 <app-ember-background></app-ember-background>
 <div class="site-container"><router-outlet /></div>
-<button class="floating-btn" [class.visible]="showToTopButton">
+<button class="floating-btn" [class.visible]="showToTopButton" (click)="scrollToTop()">
     <mat-icon>keyboard_arrow_up</mat-icon>
 </button>
 
