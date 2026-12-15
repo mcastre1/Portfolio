@@ -17,11 +17,7 @@
     <div class="modal-content" (click)="$event.stopPropagation()">
         <div class="modal-header">
 
-            <h2>{{ selectedProject.title }}</h2>
-
-            <button class="close-btn" (click)="closeModal()">
-                ✕
-            </button>
+            <h1>{{ selectedProject.title }}</h1>
 
         </div>
 
@@ -35,9 +31,9 @@
 
         <!-- Description -->
 
-        <p class="description">
+        <h2 class="description">
             {{ selectedProject.subTitle }}
-        </p>
+        </h2>
 
         <!-- Features -->
 
