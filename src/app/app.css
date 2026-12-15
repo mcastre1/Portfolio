@@ -29,3 +29,10 @@
   transform: scale(1.05);
   background: #6d28d9;
 }
+
+@media (max-width: 768px) {
+    .floating-btn{
+        bottom: 20px;
+        right: 20px;
+    }
+}
