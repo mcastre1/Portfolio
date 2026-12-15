@@ -1,0 +1,31 @@
+.floating-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(20, 20, 30, 0.9);
+    border: 1px solid #8b7cf6;
+
+    color: #8b7cf6;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px rgba(139,124,246,0.25);
+
+    cursor: pointer;
+    z-index: 1000;
+
+    transition: all 0.2s ease;
+}
+
+.floating-btn:hover {
+  transform: scale(1.05);
+  background: #6d28d9;
+}
