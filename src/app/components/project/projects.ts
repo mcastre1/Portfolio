@@ -21,9 +21,9 @@ export class Projects {
       images: ['assets/images/coffee.png'],
       subTitle: 'Full Stack Web Application',
       frameworks: 'Flask | Angular | Auth0',
-      challenges:[],
-      features:[],
-      lessonsLearned:[],
+      challenges: [],
+      features: [],
+      lessonsLearned: [],
       languages: [{ name: 'TypeScript', percentage: 39.7, color: '#3178c6' },
       { name: 'Python', percentage: 23.5, color: '#3572a5' },
       { name: 'Shell', percentage: 21.5, color: '#89e051' },
@@ -36,9 +36,9 @@ export class Projects {
       images: ["assets/images/nomnom.png"],
       subTitle: 'Cross Platform Restaurant Dish Tracker',
       frameworks: 'React Native | Expo | Supabase',
-      challenges:[],
-      features:[],
-      lessonsLearned:[],
+      challenges: [],
+      features: [],
+      lessonsLearned: [],
       languages: [{ name: 'TypeScript', percentage: 99.5, color: '#3178c6' },
       { name: 'JavaScript', percentage: 0.5, color: '#f1e05a' }]
     },
@@ -47,9 +47,9 @@ export class Projects {
       images: ["assets/images/anirecommendation.png"],
       subTitle: 'Full Stack ML Python Desktop App',
       frameworks: 'FastAPI | PyQt6 | ML',
-      challenges:[],
-      features:[],
-      lessonsLearned:[],
+      challenges: [],
+      features: [],
+      lessonsLearned: [],
       languages: [{ name: 'Python', percentage: 100, color: '#3572a5' },]
     },
     {
@@ -57,9 +57,9 @@ export class Projects {
       images: ["assets/images/powerlog.png"],
       subTitle: 'Personal Activity Logging App',
       frameworks: 'React Native | Expo',
-      challenges:[],
-      features:[],
-      lessonsLearned:[],
+      challenges: [],
+      features: [],
+      lessonsLearned: [],
       languages: [{ name: 'TypeScript', percentage: 97.6, color: '#3178c6' },
       { name: 'JavaScript', percentage: 2.4, color: '#f1e05a' }]
     },
@@ -68,9 +68,9 @@ export class Projects {
       images: ["assets/images/salesapi.png"],
       subTitle: 'Controller Based API & Vue Frontend',
       frameworks: 'C# ASP.NET | Vue',
-      challenges:[],
-      features:[],
-      lessonsLearned:[],
+      challenges: [],
+      features: [],
+      lessonsLearned: [],
       languages: [{ name: 'C#', percentage: 55.4, color: '#7355dd' },
       { name: 'Vue', percentage: 34, color: '#41b883' },
       { name: 'CSS', percentage: 5.7, color: '#663399' },
@@ -82,9 +82,9 @@ export class Projects {
       images: ["assets/images/portfolio.png"],
       subTitle: 'Website Portfolio',
       frameworks: 'Angular | CloudFlare | CI/CD',
-      challenges:[],
-      features:[],
-      lessonsLearned:[],
+      challenges: [],
+      features: [],
+      lessonsLearned: [],
       languages: [{ name: 'HTML', percentage: 39.2, color: '#9e3b24' },
       { name: 'TypeScript', percentage: 37.7, color: '#3178c6' },
       { name: 'CSS', percentage: 21.6, color: '#663399' },
@@ -93,7 +93,8 @@ export class Projects {
   ];
 
   openModal(project: Project) {
-    this.selectedProject = project
+    this.selectedProject = project;
+    this.isModalOpen = true;
   }
 
   closeModal() {

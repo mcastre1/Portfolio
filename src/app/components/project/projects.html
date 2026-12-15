@@ -14,10 +14,77 @@
 
 @if (isModalOpen && selectedProject) {
 <div class="modal-overlay" (click)="closeModal()">
-    <div class="modal-content">
-        <h2>{{ selectedProject?.title }}</h2>
-        <p>{{ selectedProject?.frameworks }}</p>
-        <button (click)="closeModal()">Close</button>
+    <div class="modal-content" (click)="$event.stopPropagation()">
+        <div class="modal-header">
+
+            <h2>{{ selectedProject.title }}</h2>
+
+            <button class="close-btn" (click)="closeModal()">
+                ✕
+            </button>
+
+        </div>
+
+        <!-- Carousel -->
+
+        <div class="carousel">
+
+            <img [src]="selectedProject.images[0]">
+
+        </div>
+
+        <!-- Description -->
+
+        <p class="description">
+            {{ selectedProject.subTitle }}
+        </p>
+
+        <!-- Features -->
+
+        <section>
+
+            <h3>Features</h3>
+
+            <ul>
+                @for (feature of selectedProject.features; track feature)
+                {
+                <li>{{ feature }}</li>
+                }
+            </ul>
+
+        </section>
+
+        <div class="info-grid">
+            <!-- Challenges -->
+
+            <section>
+
+                <h3>Challenges</h3>
+
+                <ul>
+                    @for (challenge of selectedProject.challenges; track challenge)
+                    {
+                    <li>{{ challenge }}</li>
+                    }
+                </ul>
+
+            </section>
+
+            <!-- Learned -->
+
+            <section>
+
+                <h3>What I Learned</h3>
+
+                <ul>
+                    @for (lesson of selectedProject.lessonsLearned; track lesson)
+                    {
+                    <li>{{ lesson }}</li>
+                    }
+                </ul>
+
+            </section>
+        </div>
     </div>
 </div>
 }
