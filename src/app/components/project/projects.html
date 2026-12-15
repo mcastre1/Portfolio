@@ -34,28 +34,24 @@
 
         <!-- Description -->
         <h3 class="description">
-            {{ selectedProject.subTitle }}
+            {{ selectedProject.description }}
         </h3>
 
-        <!-- Features -->
-        <section>
-
-            <h3>Features</h3>
-
-            <ul>
-                @for (feature of selectedProject.features; track feature)
-                {
-                <li>{{ feature }}</li>
-                }
-            </ul>
-        </section>
-
         <div class="info-grid">
+            <!-- Features -->
+            <section>
+                <h3><mat-icon>check_circle</mat-icon>Features</h3>
+
+                <ul>
+                    @for (feature of selectedProject.features; track feature)
+                    {
+                    <li>{{ feature }}</li>
+                    }
+                </ul>
+            </section>
             <!-- Challenges -->
             <section>
-
-                <h3>Challenges</h3>
-
+                <h3><mat-icon>warning</mat-icon>Challenges</h3>
                 <ul>
                     @for (challenge of selectedProject.challenges; track challenge)
                     {
@@ -66,9 +62,7 @@
 
             <!-- Learned -->
             <section>
-
-                <h3>What I Learned</h3>
-
+                <h3><mat-icon>school</mat-icon>What I Learned</h3>
                 <ul>
                     @for (lesson of selectedProject.lessonsLearned; track lesson)
                     {
