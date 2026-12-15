@@ -24,8 +24,14 @@
         <!-- Carousel -->
 
         <div class="carousel">
+            <button class="carousel-btn left" (click)="previousImage()">
+                <mat-icon>chevron_left</mat-icon>
+            </button>
+            <img [src]="selectedProject.images[currentImage]">
+            <button class="carousel-btn right" (click)="nextImage()">
+                <mat-icon>chevron_right</mat-icon>
+            </button>
 
-            <img [src]="selectedProject.images[0]">
 
         </div>
 

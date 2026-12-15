@@ -2,9 +2,10 @@ import { Component } from '@angular/core';
 import { LanguageBar } from '../language-bar/language-bar';
 import { CommonModule } from '@angular/common';
 import { Project } from '../../models/project';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
-  imports: [LanguageBar, CommonModule],
+  imports: [LanguageBar, CommonModule, MatIconModule],
   standalone: true,
   selector: 'app-projects',
   styleUrl: './projects.css',
@@ -14,6 +15,7 @@ import { Project } from '../../models/project';
 export class Projects {
   isModalOpen = false;
   selectedProject?: Project;
+  currentImage = 0;
 
   projectList: Project[] = [
     {
@@ -99,5 +101,17 @@ export class Projects {
 
   closeModal() {
     this.isModalOpen = false;
+  }
+
+  nextImage(): void {
+    this.currentImage =
+      (this.currentImage + 1) %
+      this.selectedProject!.images.length;
+  }
+
+  previousImage(): void {
+    this.currentImage =
+      (this.currentImage - 1 + this.selectedProject!.images.length) %
+      this.selectedProject!.images.length;
   }
 }
