@@ -6,6 +6,7 @@ export interface Project {
     features: string[];
     challenges: string[];
     lessonsLearned: string[];
+    description:string;
     languages: {
         name:string;
         percentage:number;
