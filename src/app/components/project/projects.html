@@ -1,9 +1,9 @@
 <div class="projects-container">
 
     @for(project of projectList; track project.title){
-    <div class="project-card" (click)="openModal(project.title, '')" tabindex="0">
+    <div class="project-card" (click)="openModal(project)" tabindex="0">
         <h2>{{project.title}}</h2>
-        <img class="project-image" src={{project.image}} />
+        <img class="project-image" src={{project.images[0]}} />
         <h3>{{project.subTitle}}</h3>
         <h4>{{project.frameworks}}</h4>
         <app-language-bar [languages]="project.languages">
@@ -12,12 +12,81 @@
     }
 </div>
 
-@if (isModalOpen) {
+@if (isModalOpen && selectedProject) {
 <div class="modal-overlay" (click)="closeModal()">
-    <div class="modal-content">
-        <h2>{{ modalTitle }}</h2>
-        <p>{{ modalContent }}</p>
-        <button (click)="closeModal()">Close</button>
+    <div class="modal-content" (click)="$event.stopPropagation()">
+        <div class="modal-header">
+
+            <h1>{{ selectedProject.title }}</h1>
+
+        </div>
+
+        <!-- Carousel -->
+
+        <div class="carousel">
+            <button class="carousel-btn left" (click)="previousImage()">
+                <mat-icon>chevron_left</mat-icon>
+            </button>
+            <img [src]="selectedProject.images[currentImage]">
+            <button class="carousel-btn right" (click)="nextImage()">
+                <mat-icon>chevron_right</mat-icon>
+            </button>
+
+
+        </div>
+
+        <!-- Description -->
+
+        <h3 class="description">
+            {{ selectedProject.subTitle }}
+        </h3>
+
+        <!-- Features -->
+
+        <section>
+
+            <h3>Features</h3>
+
+            <ul>
+                @for (feature of selectedProject.features; track feature)
+                {
+                <li>{{ feature }}</li>
+                }
+            </ul>
+
+        </section>
+
+        <div class="info-grid">
+            <!-- Challenges -->
+
+            <section>
+
+                <h3>Challenges</h3>
+
+                <ul>
+                    @for (challenge of selectedProject.challenges; track challenge)
+                    {
+                    <li>{{ challenge }}</li>
+                    }
+                </ul>
+
+            </section>
+
+            <!-- Learned -->
+
+            <section>
+
+                <h3>What I Learned</h3>
+
+                <ul>
+                    @for (lesson of selectedProject.lessonsLearned; track lesson)
+                    {
+                    <li>{{ lesson }}</li>
+                    }
+                </ul>
+
+            </section>
+        </div>
     </div>
 </div>
 }

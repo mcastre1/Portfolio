@@ -31,7 +31,7 @@
 }
 
 @media (max-width: 768px) {
-    .projects-container{
+    .projects-container {
         grid-template-columns: 1fr;
     }
 }
@@ -51,14 +51,84 @@
 .modal-content {
     display: flex;
     flex-direction: column;
+    width: min(1200px, 95vw);
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: rgba(25, 25, 25, .3);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid #897ddd;
+    border-radius: 16px;
+
+    padding: 1rem;
     align-items: center;
     justify-content: center;
-    background: rgba(25, 25, 25, 0.3);
-    border: 1px solid #897ddd;
+}
+
+.carousel {
+    position: relative;
+    width: 100%;
+}
+
+.carousel img {
+    width: 100%;
+    height: auto;
+
+    display: block;
     border-radius: 12px;
-    padding: 1.5rem;
+}
+
+.carousel-btn {
+    position: absolute;
+
+    top: 50%;
+    transform: translateY(-50%);
+
+    z-index: 2;
+
+    background: rgba(137, 125, 221, 0.8);
     backdrop-filter: blur(5px);
-    box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
+    color: white;
+
+    border: none;
+    border-radius: 50%;
+
+    width: 40px;
+    height: 40px;
+
+    cursor: pointer;
+}
+
+.left {
+    left: 10px;
+}
+
+.right {
+    right: 10px;
+}
+
+.info-grid {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 80%;
+}
+
+@media (max-width: 768px) {
+    .info-grid {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 768px) {
+    .carousel img {
+        max-height: 400px;
+        object-fit: contain;
+    }
 }
 
 
